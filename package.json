@@ -1,0 +1,13 @@
+{
+  "name": "moral-dictation02-b2",
+  "private": true,
+  "description": "Static four-station PWA for B2 passage dictation practice.",
+  "scripts": {
+    "test": "node tests/answers.test.js && node tests/walk.js",
+    "test:answers": "node tests/answers.test.js",
+    "test:walk": "node tests/walk.js"
+  },
+  "devDependencies": {
+    "puppeteer-core": "24.36.1"
+  }
+}
